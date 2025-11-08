@@ -1,0 +1,948 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    font-family: "Inria Sans", sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--fundo);
+    transition: 0.5s;
+}
+
+:root {
+    --fundo: white;
+    --fundo2: #E5E5E5;
+    --texto: red;
+    --button: red;
+    --texto2: black;
+}
+
+.darkmode {
+    --fundo: #282727;
+    --fundo2: #B1B1B1;
+    --fundo3: #680000;
+    --texto: white;
+    --button: #270D0D;
+    --texto2: white;
+}
+
+header {
+    background-color: black;
+    height: 92px;
+    width: 100%;
+    position: fixed;
+    /* Fixa o elemento na tela */
+    top: 0;
+    /* Alinha ao topo da janela */
+    z-index: 100;
+}
+
+#menu {
+    height: 92px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 300px 300px 300px 300px 200px 200px 250px;
+}
+
+.inicio {
+    font-size: 20px;
+    color: white;
+    align-items: center;
+    margin-top: 12%;
+    margin-left: 50%;
+}
+
+#linguagem {
+    height: 55px;
+    width: 110px;
+    background-color: white;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    padding: 17px;
+    margin-top: 20px;
+    margin-left: 160px;
+}
+
+#modo {
+    height: 55px;
+    width: 55px;
+    background-color: white;
+    border-radius: 50px;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 110px;
+}
+
+#svgSun {
+    height: 30px;
+    width: 30px;
+}
+
+#meuCurriculo {
+    height: 50px;
+    width: 200px;
+    background-color: white;
+    margin-top: 20px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+#meuCurriculo h1 a{
+    color: black;
+}
+
+#bolinhaVermelha {
+    height: 20px;
+    width: 20px;
+    background-color: #A30C0C;
+    margin-left: 15px;
+    border-radius: 50px;
+}
+
+.meuCurriculo {
+    margin-left: 10px;
+    font-weight: 200;
+    font-size: 21px;
+}
+
+#parte1 {
+    width: 100%;
+    height: 90vh;
+}
+
+/*Quadrados da primeira pagina*/
+
+.quadrado {
+    position: absolute;
+    background-color: #D20003;
+}
+
+.quadrado1 {
+    position: absolute;
+    left: 65px;
+    height: 55px;
+    width: 55px;
+    rotate: 20deg;
+    animation: mover1 1.4s infinite alternate;
+}
+
+@keyframes mover1 {
+    from {
+        margin-top: 150px;
+    }
+
+    to {
+        margin-top: 160px;
+    }
+
+}
+
+.quadrado2 {
+    top: 110px;
+    left: 240px;
+    height: 40px;
+    width: 40px;
+    rotate: 70deg;
+    animation: mover2 1.3s infinite alternate;
+}
+
+@keyframes mover2 {
+    from {
+        margin-top: 60px;
+    }
+
+    to {
+        margin-top: 70px;
+    }
+
+}
+
+.quadrado3 {
+    top: 240px;
+    left: 120px;
+    height: 40px;
+    width: 40px;
+    rotate: 70deg;
+    animation: mover3 1.5s infinite alternate;
+}
+
+@keyframes mover3 {
+    from {
+        margin-top: 60px;
+    }
+
+    to {
+        margin-top: 70px;
+    }
+
+}
+
+.quadrado4 {
+    top: 100px;
+    right: 300px;
+    height: 40px;
+    width: 40px;
+    rotate: 70deg;
+    animation: mover4 1.5s infinite alternate;
+}
+
+@keyframes mover4 {
+    from {
+        margin-top: 50px;
+    }
+
+    to {
+        margin-top: 60px;
+    }
+
+}
+
+.quadrado5 {
+    top: 700px;
+    right: 150px;
+    height: 50px;
+    width: 50px;
+    rotate: 70deg;
+    animation: mover5 1s infinite alternate;
+}
+
+@keyframes mover5 {
+    from {
+        margin-top: 50px;
+    }
+
+    to {
+        margin-top: 60px;
+    }
+
+}
+
+.quadrado6 {
+    bottom: 100px;
+    right: 400px;
+    height: 40px;
+    width: 40px;
+    rotate: 7deg;
+    animation: mover6 1.5s infinite alternate;
+}
+
+@keyframes mover6 {
+    from {
+        margin-top: 10px;
+    }
+
+    to {
+        margin-bottom: 10px;
+    }
+
+}
+
+.quadrado7 {
+    bottom: 200px;
+    left: 150px;
+    ;
+    height: 60px;
+    width: 60px;
+    rotate: 70deg;
+    animation: mover7 1.4s infinite alternate;
+}
+
+@keyframes mover7 {
+    from {
+        margin-top: 10px;
+    }
+
+    to {
+        margin-bottom: 10px;
+    }
+
+}
+
+.quadrado8 {
+    bottom: 150px;
+    left: 400px;
+    ;
+    height: 50px;
+    width: 50px;
+    rotate: 20deg;
+    animation: mover8 1.8s infinite alternate;
+}
+
+@keyframes mover8 {
+    from {
+        margin-top: 10px;
+    }
+
+    to {
+        margin-bottom: 10px;
+    }
+
+}
+
+
+
+button {
+    border: none;
+    padding: .8px 2px;
+    background-color: white;
+    color: white;
+    cursor: pointer;
+}
+
+#tema {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-family: "Instrument Sans", sans-serif;
+    background-color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50px 50px 50px 50px;
+}
+
+#tema svg {
+    fill: black;
+    transition: 0.7s;
+}
+
+#tema svg:hover {
+    width: 26px;
+    height: 26px;
+    margin-left: 2px;
+    transition-duration: 0.7s;
+}
+
+#tema svg:last-child {
+    display: none;
+}
+
+.darkmode #tema svg:first-child {
+    display: none;
+}
+
+.darkmode #tema svg:last-child {
+    display: block;
+}
+
+/*Texto inicial*/
+
+.textoApresentacao {
+    position: absolute;
+    top: 35%;
+    left: 14%;
+}
+
+.lado {
+    display: flex;
+}
+
+.red {
+    color: #D20003;
+}
+
+.fontKoulen {
+    font-family: "Koulen", sans-serif
+}
+
+.tamanhoTexto1 {
+    font-size: 55px;
+}
+
+.tamanhoTexto2 {
+    font-size: 70px;
+    color: var(--texto2);
+}
+
+#souo{
+    color: var(--texto2);
+}
+
+#ds{
+    color: var(--texto2);
+}
+
+.tamanhoTexto3 {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/*Animação do texto de animação*/
+
+.wrapper {
+    display: flex;
+}
+
+.wrapper .txt-statico {
+    color: var(--fundoheader);
+    font-size: 25px;
+    font-weight: 600;
+    font-family: "Instrument Sans", sans-serif;
+}
+
+.wrapper .txt-dinamico {
+    margin-left: 15px;
+    height: 90px;
+    line-height: 90px;
+    overflow: hidden;
+    margin-top: -30px;
+}
+
+.txt-dinamico li {
+    list-style: none;
+    color: #D20003;
+    font-size: 25px;
+    font-family: "K2D", sans-serif;
+    font-weight: bold;
+    position: relative;
+    top: 0;
+    animation: slide 12s steps(4) infinite;
+}
+
+@keyframes slide {
+    100% {
+        top: -360px;
+    }
+}
+
+.txt-dinamico li span {
+    position: relative;
+    margin: 5px 0;
+    line-height: 90px;
+}
+
+.txt-dinamico li span::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background: white;
+    transition: 0.5s;
+    border-left: 2px solid #D20003;
+    animation: typing 3s steps(9) infinite;
+    margin-top: 30px;
+}
+
+.darkmode .txt-dinamico li span::after {
+    background: #282727;
+}
+
+@keyframes typing {
+
+    40%,
+    60% {
+        left: calc(100% + 30px);
+    }
+
+    100% {
+        left: 0;
+    }
+}
+
+/* Organização da foto do inicio */
+
+#ajuste {
+    top: 230px;
+    right: 230px;
+    display: flex;
+    justify-content: right;
+    position: relative;
+}
+
+.img-person {
+    width: 450px;
+    height: 450px;
+    border: #282727 solid;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.conf-img{
+    height: 500px;
+}
+
+/* Parte sobre mim */
+
+#parte2 {
+    height: 125vh;
+}
+
+
+.sobreMim {
+    font-size: 40px;
+    position: absolute;
+    top: 1050px;
+    left: 42%; 
+    color: var(--texto2);
+}
+
+.linhaSobreMim {
+    height: 4px;
+    background-color: #D20003;
+    width: 190px;
+    position: absolute;
+    left: 46%;
+    top: 1130px;
+    animation-timing-function: ease;
+
+}
+
+@keyframes linha1 {
+    from {
+        left: 0px;
+    }
+
+    to {
+        left: 47%px;
+    }
+}
+
+.ajuste-sobre-mim {
+    top: 250px;
+    right: 230px;
+    display: flex;
+    justify-content: right;
+    position: relative;
+}
+
+.img-person-sobre-mim {
+    width: 450px;
+    height: 450px;
+    border: #282727 solid;
+    border-radius: 10%;
+    overflow: hidden;
+    position: absolute;
+    bottom: -80%;
+    left: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.conf-imgg{
+    height: 500px;
+}
+
+.texto-sobre-mim {
+    font-size: 23px;
+    position: absolute;
+    right: 200px;
+    bottom: -60%;
+    text-align: center;
+    height: 200px;
+    width: 700px;
+    color: var(--texto2);
+}
+
+
+
+/* Quadrados da parte sobre mim */
+
+.quadradosp2 {
+    position: absolute;
+}
+
+.quadradop21 {
+    top: 220px;
+    left: 100px;
+    ;
+    height: 50px;
+    width: 50px;
+    rotate: 20deg;
+    animation: moverp21 1.8s infinite alternate;
+}
+
+@keyframes moverp21 {
+    from {
+        margin-top: 10px;
+    }
+
+    to {
+        margin-bottom: 10px;
+    }
+}
+
+.quadradop22 {
+    top: 370px;
+    left: 130px;
+    ;
+    height: 65px;
+    width: 65px;
+    rotate: 70deg;
+    animation: moverp22 1.4s infinite alternate;
+}
+
+@keyframes moverp22 {
+    from {
+        margin-top: 10px;
+    }
+
+    to {
+        margin-bottom: 10px;
+    }
+}
+
+.quadradop23 {
+    top: 240px;
+    left: 300px;
+    ;
+    height: 50px;
+    width: 50px;
+    rotate: 70deg;
+    animation: moverp23 1.6s infinite alternate;
+}
+
+@keyframes moverp23 {
+    from {
+        margin-top: 10px;
+    }
+
+    to {
+        margin-bottom: 10px;
+    }
+}
+
+.quadradop24 {
+    top: 240px;
+    left: 1600px;
+    ;
+    height: 55px;
+    width: 55px;
+    rotate: 70deg;
+    animation: moverp24 1.2s infinite alternate;
+}
+
+@keyframes moverp24 {
+    from {
+        margin-top: 10px;
+    }
+
+    to {
+        margin-bottom: 10px;
+    }
+}
+
+.quadradop25 {
+    top: 290px;
+    left: 1800px;
+    ;
+    height: 50px;
+    width: 50px;
+    rotate: 95deg;
+    animation: moverp25 1s infinite alternate;
+}
+
+@keyframes moverp25 {
+    from {
+        margin-top: 10px;
+    }
+
+    to {
+        margin-bottom: 10px;
+    }
+}
+
+.quadradop26 {
+    top: 1050px;
+    left: 500px;
+    height: 60px;
+    width: 60px;
+    rotate: 65deg;
+    animation: moverp26 1.3s infinite alternate;
+}
+
+@keyframes moverp26 {
+    from {
+        margin-top: 10px;
+    }
+
+    to {
+        margin-bottom: 10px;
+    }
+}
+
+.quadradop27 {
+    top: 970px;
+    left: 650px;
+    height: 55px;
+    width: 55px;
+    rotate: 45deg;
+    animation: moverp27 1.7s infinite alternate;
+}
+
+@keyframes moverp27 {
+    from {
+        margin-top: 10px;
+    }
+
+    to {
+        margin-bottom: 10px;
+    }
+}
+
+.quadradop28 {
+    top: 1060px;
+    left: 800px;
+    height: 50px;
+    width: 50px;
+    rotate: -75deg;
+    animation: moverp28 1s infinite alternate;
+}
+
+@keyframes moverp28 {
+    from {
+        margin-top: 10px;
+    }
+
+    to {
+        margin-bottom: 10px;
+    }
+}
+
+.quadradop29 {
+    top: 1000px;
+    left: 935px;
+    height: 50px;
+    width: 50px;
+    rotate: 70deg;
+    animation: moverp29 1.2s infinite alternate;
+}
+
+@keyframes moverp29 {
+    from {
+        margin-top: 10px;
+    }
+
+    to {
+        margin-bottom: 10px;
+    }
+}
+
+/* Parte Minhas redes */
+
+#parte3 {
+    height: 100vh;
+}
+
+/* Quadrados parte 3 */
+
+.quadradop31 {
+    position: absolute;
+    right: 80px;
+    height: 60px;
+    width: 60px;
+    rotate: 50deg;
+    animation: moverp31 1.2s infinite alternate;
+}
+
+@keyframes moverp31 {
+    from {
+        margin-top: 10px;
+    }
+
+    to {
+        margin-bottom: 17px;
+    }
+}
+
+.quadradop32 {
+    position: absolute;
+    right: 330px;
+    top: 2100px;
+    height: 50px;
+    width: 50px;
+    rotate: -75deg;
+    animation: moverp32 1.5s infinite alternate;
+}
+
+@keyframes moverp32 {
+    from {
+        margin-top: 10px;
+    }
+
+    to {
+        margin-bottom: 17px;
+    }
+}
+
+.quadradop33 {
+    position: absolute;
+    right: 90px;
+    top: 2270px;
+    height: 50px;
+    width: 50px;
+    rotate: 75deg;
+    animation: moverp33 1s infinite alternate;
+}
+
+@keyframes moverp33 {
+    from {
+        margin-top: 10px;
+    }
+
+    to {
+        margin-bottom: 17px;
+    }
+}
+
+.quadradop34 {
+    position: absolute;
+    left: 270px;
+    top: 2300px;
+    height: 60px;
+    width: 60px;
+    rotate: 18deg;
+    animation: moverp34 1s infinite alternate;
+}
+
+@keyframes moverp34 {
+    from {
+        margin-top: 10px;
+    }
+
+    to {
+        margin-bottom: 17px;
+    }
+}
+
+.quadradop35 {
+    position: absolute;
+    left: 100px;
+    top: 2430px;
+    height: 50px;
+    width: 50px;
+    rotate: 45deg;
+    animation: moverp35 1.8s infinite alternate;
+}
+
+@keyframes moverp35 {
+    from {
+        margin-top: 10px;
+    }
+
+    to {
+        margin-bottom: 20px;
+    }
+}
+
+/* Texto minhas redes */
+
+.text-minhas-redes {
+    font-size: 50px;
+    position: absolute;
+    left: 250px;
+    top: 2600px;
+    color: var(--texto2);
+}
+
+.linha-minhas-redes {
+    height: 4px;
+    background-color: #D20003;
+    width: 570px;
+}
+
+.minhas-redes li {
+    list-style-type: none;
+    font-size: 100px;
+    font-weight: bold;
+    position: relative;
+    top: 0;
+    margin: 40px;
+}
+
+.minhas-redes a {
+    color: black;
+    color: var(--texto2);
+}
+
+.minhas-redes {
+    position: absolute;
+    right: 170px;
+    top: 2410px;
+}
+
+.cor-lista {
+    color: black;
+}
+
+.cor-lista i {
+    color: #D20003;
+}
+
+/* Parte 4 Habilidades */
+
+#parte4 {
+    height: 75vh;
+    background-color: black;
+}
+
+.habilidades {
+    top: 3100px;
+    font-size: 50px;
+    left: 100px;
+    color: white;
+    position: absolute;
+}
+
+.linha-habilidades {
+    height: 4px;
+    background-color: #D20003;
+    width: 350px;
+}
+
+#organizacao-habilidades {
+    display: grid;
+    grid-template-columns: repeat(auto-fit , minmax(550px , 1fr));
+    grid-template-rows: repeat(auto-fit , minmax(300px , 1fr));
+    justify-content: center;
+    align-items: center;
+    margin-left: 190px;
+    margin-top: 120px;
+}
+
+.hab {
+    height: 200px;
+    width: 270px;
+    border-radius: 9%;
+    color: black;
+    background-color: #D20003;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hab:hover{
+    transform: scale(1.03);
+    transition: 0.5s ease;
+}
+
+#linguagemPT{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+select{
+    border: none;
+    cursor: pointer;
+    font-size: 17px;
+    margin-left: 7px;
+    outline: none;
+}
+
+input,
+textarea{
+    background-color: black;
+}
